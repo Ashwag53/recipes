@@ -1,5 +1,7 @@
 #ingredients
 -peas 
--onion
+-spring onion
 -potato
-#instr
+#instructions
+
+
